@@ -11,11 +11,13 @@ website:
         text: Home
       - href: https://jelsema.github.io/ppcb/
         text: PPCB
+      - href: research/index.qmd
+        text: "Research"        
       # - text: Research
       #   menu:
-      #     - text: "Paper 1"
+      #     - text: "Reliability"
       #       href: research/paper1.qmd
-      #     - text: "Paper 2"
+      #     - text: "Robust"
       #       href: research/paper2.qmd
 format:
   html:

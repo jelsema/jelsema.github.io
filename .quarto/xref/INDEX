@@ -19,5 +19,11 @@
   },
   "research/paper2.qmd": {
     "paper2.html": "508daf63"
+  },
+  "research/reliability.qmd": {
+    "reliability.html": "b20b4ee1"
+  },
+  "research/index.qmd": {
+    "index.html": "252eb7fd"
   }
 }

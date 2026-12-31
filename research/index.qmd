@@ -1,0 +1,72 @@
+---
+title: "Research"
+---
+
+
+While it isn't my primary focus, I am involved now and again on something which leads to a publication. 
+My research focus has shifted a bit over time. 
+In grad school I worked on large spatial models.
+During my postdoc and continuing afterwards for a bit I worked on order-restricted inference. 
+More recently I've become interested in reliability methods.
+
+At some point I may set up additional pages for some additional description or demonstrations of some of these methods or packages.
+
+# Spatial Statistics
+
+
+C. Jelsema, R. Paul, 
+"Spatial Mixed Effects Models for Compositional Data with Applications to Coal Geology," 
+*International Journal of Coal Geology*, 
+vol. 114, 2013, doi: 10.1016/j.coal.2013.04.004.
+
+R. Paul, C. Jelsema, K. Lau, 
+"A flexible class of reduced rank spatial models for large non-Gaussian datasets," 
+*Current Trends in Bayesian Methodology with Applications*, 
+2015, doi: 10.1201/b18502-24.
+
+C. Jelsema, R. Kwok, S. Peddada, 
+"Threshold knot selection for large-scale spatial models with applications to the Deepwater Horizon disaster," 
+*Journal of Statistical Computation and Simulation*, 
+vol. 81, no. 11, 2019, doi: 10.1080/00949655.2019.1610884.
+
+
+C. Jelsema, R. Paul, J. McKean, 
+"Robust estimation and fitting for reduced rank models for large spatial datasets," 
+*REVSTAT Statistical Journal*, 
+vol. 18, no. 2, 2020, doi: 10.57805/revstat.v18i2.297.
+[PDF](https://www.ine.pt/revstat/pdf/REVSTAT_v18-n2-5.pdf)
+
+
+# Order-restricted Inference
+
+
+C. Jelsema, S. Peddada, 
+"CLME: An R package for Linear Mixed Effects Models under Inequality Constraints," 
+*Journal of statistical software*, 
+vol. 75, 2016, doi: 10.18637/jss.v075.i01. 
+[PDF](https://www.jstatsoft.org/article/view/v075i01) | 
+[CRAN](https://cran.r-project.org/web/packages/CLME/index.html)
+
+
+O. Davidov, C. Jelsema, S. Peddada, 
+"Testing for Inequality Constraints in Singular Models by Trimming or Winsorizing the Variance Matrix," 
+*Journal of the American Statistical Association*, 
+vol. 113, no. 522, pp. 906--918, 2018, doi: 10.1080/01621459.2017.1301258. 
+
+
+
+# Reliability
+
+C. Jelsema, O. Beck, M. Parsons, K. Shuler, M. Macali, 
+"Sequential adaptive Bayesian estimation for reliability in the context of sequential lot sampling", 
+*Journal of Quality Technology*,
+2026, 10.1080/00224065.2026.2757265. 
+[PostPrint](https://jelsema.github.io/research/papers/SABER-SLS-postprint.pdf) | 
+[GitHub](https://github.com/sandialabs/rsaber)
+
+
+
+
+
+
+

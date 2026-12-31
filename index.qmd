@@ -9,8 +9,6 @@ title: ""
 ::: {.column width="35%" .text-center}
 ![](images/general/avatar.jpg){.rounded-circle}
 
-*Principle Member of Technical Staff*
-
 Sandia National Laboratories
 
 
@@ -42,8 +40,7 @@ but he also introduced me to the area of order-restricted inference. With him I 
 using nonparametric bootstrap for inference.
 
 Since joining Sandia my research efforts have been drawn to what is needed for the problems at hand. 
-This has brought me to investigate methods for reliability. I've also started dabbling with robust 
-nonparametric methods once again.
+This has brought me to investigate methods for reliability. I've also started dabbling with robust methods once again.
 
 Eventually this website will provide some links to R packages, research papers, or some other miscellaneous thoughts I feel like writing a bit about.
 
