@@ -61,7 +61,7 @@ C. Jelsema, O. Beck, M. Parsons, K. Shuler, M. Macali,
 "Sequential adaptive Bayesian estimation for reliability in the context of sequential lot sampling", 
 *Journal of Quality Technology*,
 2026, 10.1080/00224065.2026.2757265. 
-[PostPrint](https://jelsema.github.io/research/papers/SABER-SLS-postprint.pdf) | 
+[PostPrint](https://github.com/jelsema/jelsema.github.io/tree/master/research/papers) | 
 [GitHub](https://github.com/sandialabs/rsaber)
 
 
